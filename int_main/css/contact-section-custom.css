@@ -1,0 +1,61 @@
+/* Contact Section - Green Colors (#05BFC9) */
+
+.contact-section {
+    /* Heading colors remain default but can adjust if needed */
+}
+
+/* Contact form button */
+.contact-section .btn-primary {
+    background-color: #05BFC9 !important;
+    border-color: #05BFC9 !important;
+}
+
+.contact-section .btn-primary:hover {
+    background-color: #049BA7 !important;
+    border-color: #049BA7 !important;
+}
+
+/* Form control borders */
+.contact-section .form-control {
+    border-color: #05BFC9 !important;
+}
+
+.contact-section .form-control:focus {
+    border-color: #05BFC9 !important;
+    box-shadow: 0 0 0 0.2rem rgba(5, 191, 201, 0.25) !important;
+}
+
+/* Contact info icons background - Green */
+.contact-section .dbox .icon {
+    background: #05BFC9 !important;
+}
+
+.contact-section .dbox .icon span {
+    color: #fff !important;
+    font-size: 20px !important;
+}
+
+/* Contact info text colors - Green */
+.contact-section .dbox p span {
+    color: #05BFC9 !important;
+    font-weight: 600;
+}
+
+.contact-section .dbox p a {
+    color: #05BFC9 !important;
+    text-decoration: none;
+}
+
+.contact-section .dbox p a:hover {
+    color: #049BA7 !important;
+    text-decoration: underline;
+}
+
+/* Heading section text */
+.contact-section .heading-section span {
+    color: #05BFC9 !important;
+}
+
+.contact-section .heading-section h2 {
+    color: #1F2937 !important;
+}

@@ -1,0 +1,18 @@
+/* Services Section - Icon Background Color (#03BFCA) */
+
+#services-section .services .icon {
+    background: #03BFCA !important;
+}
+
+#services-section .services .icon span {
+    color: #fff !important;
+}
+
+/* Hover state - invert colors */
+#services-section .services:hover .icon {
+    background: #fff !important;
+}
+
+#services-section .services:hover .icon span {
+    color: #03BFCA !important;
+}

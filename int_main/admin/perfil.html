@@ -1,0 +1,39 @@
+
+<!--Modal para trocar o nome e foto do admin-->
+
+<div class="modal fade" id="modalPerfilAdmin" tabindex="-1" aria-labelledby="modalPerfilAdminLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPerfilAdminLabel">Editar Perfil</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="formPerfilAdmin" enctype="multipart/form-data">
+                    <div class="mb-3 text-center">
+                        <img id="previewFotoAdmin" src="" alt="Foto de Perfil" class="rounded-circle" width="100" height="100">
+                    </div>
+                    <div class="mb-3">
+                        <label for="fotoAdmin" class="form-label">Alterar Foto de Perfil</label>
+                        <input class="form-control" type="file" id="fotoAdmin" name="fotoAdmin" accept="image/*">
+                    </div>
+                    <div class="mb-3">
+                        <label for="nomeAdmin" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="nomeAdmin" name="nomeAdmin" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+

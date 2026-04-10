@@ -1,0 +1,263 @@
+/*===================== 
+  Professional Modern Color Scheme
+  Primary: Modern Blue
+  Secondary: Darker Blue
+  Accent: Warm Amber
+=====================*/
+
+:root {
+  --primary: #2563EB;
+  --primary-dark: #1E40AF;
+  --primary-light: #3B82F6;
+  --secondary: #0156AD;
+  --accent: #F59E0B;
+  --accent-dark: #D97706;
+  --accent-light: #FBBF24;
+  --light-bg: #F8F9FA;
+  --light-text: #6B7280;
+  --border: #E5E7EB;
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+}
+
+/* Primary Background Color */
+.bg-primary,
+.btn,
+.comments-area .comment-form p input[type="submit"],
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus,
+.feature-filters .active > [class*="btn"],
+.list-num-count > li:before,
+.pagination-bx.primary .pagination > li > a,
+.pagination-bx.primary .pagination > li > span,
+button.back-to-top,
+.rev-btn {
+  background-color: var(--primary);
+}
+
+/* Primary Hover / Dark */
+.btn:active,
+.btn:hover,
+.btn:focus,
+.active > .btn,
+.bg-primary-dark,
+.pagination > li > a:hover,
+.pagination > li > span:hover,
+.pagination > li > a:focus,
+.pagination > li > span:focus,
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus,
+.sidenav .closebtn:hover,
+.sidenav .closebtn:focus,
+.owl-btn-1.primary .owl-prev:hover,
+.owl-btn-1.primary .owl-next:hover,
+.owl-btn-2.primary .owl-prev:hover,
+.owl-btn-2.primary .owl-next:hover,
+.pagination-bx.primary .pagination > li > a:hover,
+.pagination-bx.primary .pagination > li > span:hover,
+.pagination-bx.primary .pagination > li.active > span,
+.pagination-bx.primary .pagination > li.active > a {
+  background-color: var(--primary-dark);
+}
+
+/* Primary Text Color */
+a,
+.text-primary,
+.primary li:before,
+.menu-links .nav > li.active > a,
+.menu-links .nav > li:hover > a,
+.menu-links .nav > li .mega-menu > li ul a:hover,
+.menu-links .nav > li .sub-menu li:hover > a,
+footer a:active,
+footer a:focus,
+footer a:hover,
+footer h1 a,
+footer h2 a,
+footer h3 a,
+footer h4 a,
+footer h5 a,
+footer h6 a,
+footer p a,
+.testimonial-1 .testimonial-position,
+.acod-head a:after,
+.acod-head a,
+.acod-head a:hover,
+.acod-head a.collapsed:hover,
+.ttr-tabs .nav-tabs > li > a i,
+h1 a:hover,
+h2 a:hover,
+h3 a:hover,
+h4 a:hover,
+h5 a:hover,
+h6 a:hover,
+.btn.outline,
+.btn-link:hover {
+  color: var(--primary);
+}
+
+/* Secondary Background Color */
+.bg-secondry {
+  background-color: var(--secondary);
+}
+
+/* Secondary Text Color */
+.text-secondry {
+  color: var(--secondary);
+}
+
+/* Overlay Effects */
+.ovpr-light:after,
+.ovpr-middle:after,
+.ovpr-dark:after,
+.ovpr:after,
+.bg-primary {
+  background-color: var(--primary);
+}
+
+/* Footer */
+.footer-top,
+.footer-bottom {
+  background-color: var(--secondary);
+}
+
+/* Gradient Effects */
+.ovbl-middle::after,
+.ovbl-light::after,
+.ovbl-dark::after {
+  background: linear-gradient(45deg, #1F3A93 0%, var(--primary) 50%, #1E40AF 100%);
+}
+
+.ttr-notify-header::after,
+.widget-bg1,
+.ttr-search-bar,
+.ttr-header,
+.ovpr-dark:after,
+.pricingtable-main,
+.account-head:after {
+  background: linear-gradient(45deg, var(--primary) 0%, var(--primary-dark) 100%);
+}
+
+/* Accent Color (Buttons, Highlights) */
+.course-info-list ul li a.active,
+.course-info-list ul li a:hover,
+.profile-tabnav .nav li a.active,
+button.back-to-top,
+.upcoming-event-carousel.owl-btn-1 .owl-prev,
+.upcoming-event-carousel.owl-btn-1 .owl-next,
+.courses-carousel .owl-nav .owl-next,
+.courses-carousel .owl-nav .owl-prev,
+.recent-news-carousel .owl-nav .owl-next,
+.recent-news-carousel .owl-nav .owl-prev,
+.testimonial-carousel .owl-nav .owl-next,
+.testimonial-carousel .owl-nav .owl-prev {
+  background-color: var(--accent);
+  color: #000;
+}
+
+.header-transparent .secondary-menu .btn-link:hover,
+.header-transparent .menu-links .nav > li:hover > a,
+.header-transparent .menu-links .nav > li.active > a {
+  color: var(--accent);
+}
+
+.course-info-list ul li a.active:hover,
+.course-info-list ul li a:hover,
+.profile-tabnav .nav li a.active:hover,
+button.back-to-top:hover,
+.upcoming-event-carousel.owl-btn-1 .owl-prev:hover,
+.upcoming-event-carousel.owl-btn-1 .owl-next:hover,
+.courses-carousel .owl-nav .owl-next:hover,
+.courses-carousel .owl-nav .owl-prev:hover,
+.recent-news-carousel .owl-nav .owl-next:hover,
+.recent-news-carousel .owl-nav .owl-prev:hover,
+.testimonial-carousel .owl-nav .owl-next:hover,
+.testimonial-carousel .owl-nav .owl-prev:hover {
+  background-color: var(--accent-dark);
+  color: #fff;
+}
+
+.heading-bx.left .title-head {
+  border-color: var(--accent);
+}
+
+/* Light Background */
+.light-bg,
+.section-light {
+  background-color: var(--light-bg);
+}
+
+/* Light Text */
+.light-text,
+.text-muted {
+  color: var(--light-text);
+}
+
+/* Border Colors */
+.border-primary {
+  border-color: var(--primary);
+}
+
+.border-accent {
+  border-color: var(--accent);
+}
+
+/* Transitions */
+a,
+.btn,
+button {
+  transition: all 0.3s ease;
+}
+
+/* Focus States for Accessibility */
+.btn:focus,
+a:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Form Elements */
+.form-control:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25);
+}
+
+/* Badge and Alert Styles */
+.badge-primary {
+  background-color: var(--primary);
+}
+
+.alert-primary {
+  background-color: rgba(37, 99, 235, 0.1);
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+
+.alert-success {
+  background-color: rgba(16, 185, 129, 0.1);
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.alert-warning {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.alert-danger {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: var(--danger);
+  color: var(--danger);
+}

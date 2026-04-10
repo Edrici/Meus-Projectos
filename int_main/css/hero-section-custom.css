@@ -1,0 +1,56 @@
+/* Hero Section - White Text with Blue Accents */
+
+.hero .slider-text .text {
+    color: #000 !important;
+}
+
+/* Subheading - Blue */
+.hero .slider-text .subheading {
+    color: #0066CC !important;
+}
+
+/* Main heading - Black by default */
+.hero .slider-text h1 {
+    color: #000 !important;
+}
+
+/* Span inside h1 (Software, IntMain) - Blue */
+.hero .slider-text h1 span {
+    color: #0066CC !important;
+}
+
+/* Paragraph text - Black */
+.hero .slider-text p {
+    color: #000 !important;
+}
+
+/* Buttons */
+.hero .btn-primary {
+    background-color: #0066CC !important;
+    border-color: #0066CC !important;
+    color: #fff !important;
+}
+
+.hero .btn-primary:hover {
+    background-color: #00A896 !important;
+    border-color: #00A896 !important;
+    color: #fff !important;
+}
+
+/* Outlined button */
+.hero .btn-outline-primary {
+    background-color: transparent !important;
+    border-color: #0066CC !important;
+    color: #0066CC !important;
+}
+
+.hero .btn-outline-primary:hover {
+    background-color: #0066CC !important;
+    border-color: #0066CC !important;
+    color: #fff !important;
+}
+
+/* Ensure white text for other paragraphs in hero */
+.hero p a {
+    text-decoration: none;
+}

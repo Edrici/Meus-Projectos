@@ -1,0 +1,165 @@
+@charset "UTF-8";
+
+/* Cor dos ícones */
+.block-18 .icon span {
+    color: #fff; 
+}
+
+/* Cor do número */
+.number {
+    color: #049BA7;
+}
+
+/* Cor da descrição */
+.block-18 .text span {
+    color: #049BA7;
+}
+
+/* Cor de fundo do ícone */
+.block-18 .icon {
+    background-color: #049BA7; /* Cor de fundo com transparência */
+}
+
+.color1 {
+    color: #0457AE;
+}
+
+.color2 {
+    color: #049BA7;
+}
+
+section > .subheading span {
+    color: #0457AE;
+}
+
+.about-info .value{
+    color: #049BA7 !important;
+    font-weight: normal !important;
+}
+
+/* Cor personalizada do progress circular */
+.progress .progress-left .progress-bar {
+    border-left-color: #0457AE !important;
+    border-top-color: #0457AE !important;
+}
+
+.progress .progress-right .progress-bar {
+    border-right-color: #0457AE !important;
+    border-top-color: #0457AE !important;
+}
+
+.color3 {
+    color: #000;
+}
+
+
+/* Card de serviços - hover */
+.services {
+    transition: all 0.3s ease;
+}
+
+.services:hover {
+    background-color: #049BA7 !important;
+}
+
+/* Texto */
+.services:hover .heading,
+.services:hover p {
+    color: #ffffff !important;
+}
+
+/* Ícone */
+.services:hover .icon span {
+    color: #ffffff !important;
+}
+
+/* Opcional: realce leve */
+.services:hover {
+    transform: translateY(-5px);
+}
+
+.btn .btn-white:hover p {
+    background-color: #049BA7;
+    color: #fff;
+
+}
+
+/* Botão Contratar - hover */
+.btn.btn-white {
+    transition: all 0.3s ease;
+}
+
+.btn.btn-white:hover {
+    background-color: #049BA7 !important;
+    color: #ffffff !important;
+    border-color: #049BA7 !important;
+}
+
+
+/*ícones Rede sociais*/
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.15);
+  opacity: 0.85;
+}
+
+.social-icons a {
+  margin-right: 14px !important;
+}
+
+
+/* Loader styles */
+/* #ftco-loader {
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .35s ease, visibility .35s ease;
+}
+
+#ftco-loader.hide {
+    opacity: 0;
+    visibility: hidden;
+} */
+
+/* Estilos para o número com sinal de mais */
+.number.has-plus {
+    display: inline-flex;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #000;
+    line-height: 1;
+}
+
+.number.has-plus::after {
+    content: '+';
+    margin-left: 4px; /* CONTROLA A DISTÂNCIA */
+    font-size: 28px;
+    font-weight: 700;
+    color: #000;
+}
+
+
+
+
+
+

@@ -1,0 +1,379 @@
+/*===================== 
+  Professional Color Scheme
+  Based on Company Logo - Blue & Teal
+  Primary: Professional Blue
+  Secondary: Teal (Blue-Green)
+  Accent: Warm Gold
+=====================*/
+
+:root {
+  --primary: #0066CC;
+  --primary-dark: #004C99;
+  --primary-light: #3399FF;
+  --secondary: #0156AD;
+  --secondary-dark: #007B6A;
+  --secondary-light: #33C9B5;
+  --accent: #FFB800;
+  --accent-dark: #E6A500;
+  --accent-light: #FFD633;
+  --light-bg: #F0F7FF;
+  --light-text: #4B5563;
+  --dark-text: #1A1A1A;
+  --border: #D4E4FF;
+  --success: #00A896;
+  --warning: #FFB800;
+  --danger: #E74C3C;
+  --white: #FFFFFF;
+  --gray-50: #F9FAFB;
+  --gray-100: #F3F4F6;
+  --gray-200: #E5E7EB;
+}
+
+/* Primary Background Color */
+.bg-primary,
+.btn,
+.comments-area .comment-form p input[type="submit"],
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus,
+.feature-filters .active > [class*="btn"],
+.list-num-count > li:before,
+.pagination-bx.primary .pagination > li > a,
+.pagination-bx.primary .pagination > li > span,
+button.back-to-top,
+.rev-btn {
+  background-color: var(--primary);
+}
+
+/* Primary Hover / Dark */
+.btn:active,
+.btn:hover,
+.btn:focus,
+.active > .btn,
+.bg-primary-dark,
+.pagination > li > a:hover,
+.pagination > li > span:hover,
+.pagination > li > a:focus,
+.pagination > li > span:focus,
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus,
+.sidenav .closebtn:hover,
+.sidenav .closebtn:focus,
+.owl-btn-1.primary .owl-prev:hover,
+.owl-btn-1.primary .owl-next:hover,
+.owl-btn-2.primary .owl-prev:hover,
+.owl-btn-2.primary .owl-next:hover,
+.pagination-bx.primary .pagination > li > a:hover,
+.pagination-bx.primary .pagination > li > span:hover,
+.pagination-bx.primary .pagination > li.active > span,
+.pagination-bx.primary .pagination > li.active > a {
+  background-color: var(--primary-dark);
+}
+
+/* Primary Text Color */
+a,
+.text-primary,
+.primary li:before,
+.menu-links .nav > li.active > a,
+.menu-links .nav > li:hover > a,
+.menu-links .nav > li .mega-menu > li ul a:hover,
+.menu-links .nav > li .sub-menu li:hover > a,
+footer a:active,
+footer a:focus,
+footer a:hover,
+footer h1 a,
+footer h2 a,
+footer h3 a,
+footer h4 a,
+footer h5 a,
+footer h6 a,
+footer p a,
+.testimonial-1 .testimonial-position,
+.acod-head a:after,
+.acod-head a,
+.acod-head a:hover,
+.acod-head a.collapsed:hover,
+.ttr-tabs .nav-tabs > li > a i,
+h1 a:hover,
+h2 a:hover,
+h3 a:hover,
+h4 a:hover,
+h5 a:hover,
+h6 a:hover,
+.btn.outline,
+.btn-link:hover {
+  color: var(--primary);
+}
+
+/* Secondary Background Color */
+.bg-secondry {
+  background-color: var(--secondary);
+}
+
+/* Secondary Text Color */
+.text-secondry {
+  color: var(--secondary);
+}
+
+/* Overlay Effects */
+.ovpr-light:after,
+.ovpr-middle:after,
+.ovpr-dark:after,
+.ovpr:after,
+.bg-primary {
+  background-color: var(--primary);
+}
+
+/* Footer */
+.footer-top,
+.footer-bottom {
+  background-color: var(--secondary);
+}
+
+/* Gradient Effects */
+.ovbl-middle::after,
+.ovbl-light::after,
+.ovbl-dark::after {
+  background: linear-gradient(45deg, #1F3A93 0%, var(--primary) 50%, #1E40AF 100%);
+}
+
+.ttr-notify-header::after,
+.widget-bg1,
+.ttr-search-bar,
+.ttr-header,
+.ovpr-dark:after,
+.pricingtable-main,
+.account-head:after {
+  background: linear-gradient(45deg, var(--primary) 0%, var(--primary-dark) 100%);
+}
+
+/* Accent Color (Buttons, Highlights) */
+.course-info-list ul li a.active,
+.course-info-list ul li a:hover,
+.profile-tabnav .nav li a.active,
+button.back-to-top,
+.upcoming-event-carousel.owl-btn-1 .owl-prev,
+.upcoming-event-carousel.owl-btn-1 .owl-next,
+.courses-carousel .owl-nav .owl-next,
+.courses-carousel .owl-nav .owl-prev,
+.recent-news-carousel .owl-nav .owl-next,
+.recent-news-carousel .owl-nav .owl-prev,
+.testimonial-carousel .owl-nav .owl-next,
+.testimonial-carousel .owl-nav .owl-prev {
+  background-color: var(--accent);
+  color: #000;
+}
+
+.header-transparent .secondary-menu .btn-link:hover,
+.header-transparent .menu-links .nav > li:hover > a,
+.header-transparent .menu-links .nav > li.active > a {
+  color: var(--accent);
+}
+
+.course-info-list ul li a.active:hover,
+.course-info-list ul li a:hover,
+.profile-tabnav .nav li a.active:hover,
+button.back-to-top:hover,
+.upcoming-event-carousel.owl-btn-1 .owl-prev:hover,
+.upcoming-event-carousel.owl-btn-1 .owl-next:hover,
+.courses-carousel .owl-nav .owl-next:hover,
+.courses-carousel .owl-nav .owl-prev:hover,
+.recent-news-carousel .owl-nav .owl-next:hover,
+.recent-news-carousel .owl-nav .owl-prev:hover,
+.testimonial-carousel .owl-nav .owl-next:hover,
+.testimonial-carousel .owl-nav .owl-prev:hover {
+  background-color: var(--accent-dark);
+  color: #fff;
+}
+
+.heading-bx.left .title-head {
+  border-color: var(--accent);
+}
+
+/* Light Background */
+.light-bg,
+.section-light {
+  background-color: var(--light-bg);
+}
+
+/* Light Text */
+.light-text,
+.text-muted {
+  color: var(--light-text);
+}
+
+/* Border Colors */
+.border-primary {
+  border-color: var(--primary);
+}
+
+.border-accent {
+  border-color: var(--accent);
+}
+
+/* Transitions */
+a,
+.btn,
+button {
+  transition: all 0.3s ease;
+}
+
+/* Focus States for Accessibility */
+.btn:focus,
+a:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Form Elements */
+.form-control:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25);
+}
+
+/* Badge and Alert Styles */
+.badge-primary {
+  background-color: var(--primary);
+}
+
+.alert-primary {
+  background-color: rgba(37, 99, 235, 0.1);
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+
+.alert-success {
+  background-color: rgba(0, 168, 150, 0.1);
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.alert-warning {
+  background-color: rgba(255, 184, 0, 0.1);
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.alert-danger {
+  background-color: rgba(231, 76, 60, 0.1);
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+/* Navbar Styling */
+.ftco-navbar-light .navbar-nav .nav-link {
+  color: var(--dark-text);
+  transition: color 0.3s ease;
+}
+
+.ftco-navbar-light .navbar-nav .nav-link:hover,
+.ftco-navbar-light .navbar-nav .nav-link.active {
+  color: var(--primary);
+}
+
+.ftco-navbar-light.scrolled {
+  background-color: var(--white) !important;
+  box-shadow: 0 2px 8px rgba(0, 102, 204, 0.1);
+}
+
+.navbar-brand {
+  color: var(--primary) !important;
+  font-weight: 700;
+}
+
+.navbar-brand span {
+  color: var(--secondary);
+}
+
+/* Button Variants */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #fff;
+}
+
+.btn-secondary,
+.btn-teal {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+  color: #fff;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:active,
+.btn-teal:hover,
+.btn-teal:focus,
+.btn-teal:active {
+  background-color: var(--secondary-dark);
+  border-color: var(--secondary-dark);
+  color: #fff;
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+/* Service Cards */
+.services .icon {
+  color: var(--primary);
+  transition: all 0.3s ease;
+}
+
+.services:hover .icon {
+  color: var(--secondary);
+  transform: translateY(-5px);
+}
+
+/* Project Cards */
+.project:hover {
+  border-color: var(--primary);
+  box-shadow: 0 8px 16px rgba(0, 102, 204, 0.15);
+}
+
+/* Testimonial Section Background */
+.ftco-section.testimony-section {
+  background-color: var(--primary);
+}
+
+.ftco-section.testimony-section.bg-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+}
+
+/* Smooth Transitions */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn,
+a,
+button {
+  transition: all 0.3s ease !important;
+}

@@ -1,0 +1,29 @@
+/* Custom Testimonial Section - Blue Background */
+
+.testimony-section {
+    background: linear-gradient(135deg, #003d7a 0%, #0066cc 100%) !important;
+}
+
+.testimony-section.bg-primary {
+    background: linear-gradient(135deg, #003d7a 0%, #0066cc 100%) !important;
+}
+
+/* Ensure text is white on blue background */
+.testimony-section .heading-section-white {
+    color: #fff !important;
+}
+
+.testimony-section .heading-section-white span,
+.testimony-section .heading-section-white h2,
+.testimony-section .heading-section-white p {
+    color: #fff !important;
+}
+
+/* Carousel text styling */
+.testimony-section .carousel-testimony .item .testimony-wrap {
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.testimony-section .carousel-testimony .item .testimony-wrap .text .fa-quote-left {
+    color: #0066cc;
+}
